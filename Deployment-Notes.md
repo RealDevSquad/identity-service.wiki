@@ -20,3 +20,4 @@ Currently, we have a single AWS user on which we have deployed a production iden
 - [ ] Merge this [PullRequest](https://github.com/Real-Dev-Squad/identity-service/pull/77).
 - [ ] Set the [AmazonSSMReadOnlyAccess](https://us-east-1.console.aws.amazon.com/iam/home#/policies/arn:aws:iam::aws:policy/AmazonSSMReadOnlyAccess) Permission to the roles of profile and verify lambda function of development and production.
 - [ ] Add Firestore credential of development and production in Parameter Store of Systems Manager as `firestoreCred` name in both the region respectively.
+- [ ] Remove the unnecessary key from "Secrets Manager" for all regions of deployments. This key will otherwise incur continuous costs.
